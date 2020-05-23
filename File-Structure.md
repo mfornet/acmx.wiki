@@ -1,24 +1,57 @@
 ## Problem
 
-<!-- Structure of a problem -->
-<!-- Explain attic/config.json -->
+```
+attic/
+    config.json
+    *.md5
+    {binaries}
+    ...
+testcases/
+    *.in
+    *.out
+    *.ans
+    ...
+{main_solution}
+{generator}
+{checker}
+{brute_solution}
+```
+
+<!-- TODO: Not implemented yet. Explain how change generator / brute / checker / main solution -->
+<!-- TODO: Add link to this from Stress -->
 
 ## Contest
 
-<!-- Structure of a contest -->
+```
+.vscode/
+    tasks.json
+    launch.json
+problem0/
+problem1/
+...
+```
 
 ## Library path
 
-<!-- Structure of library -->
+TODO
 
 ## Home Path
 
-<!-- Structure of home path -->
-
--   language
--   checkers
--   attic
-
-In general `language` directory is located in **acmx.configuration.homePath**.
-
-<!-- TODO: Not implemented yet. Explain how change generator / brute / checker / main solution -->
+```
+~/.acmx
+    attic/
+        *.md5
+    checkers/
+        testlib.h
+        wcmp.cpp
+    languages/
+        {language}.json
+    solutions/
+        contest0/
+        contest1/
+        ...
+    templates/
+        brute.cpp
+        gen.py
+        sol.cpp
+```
