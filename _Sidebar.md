@@ -15,6 +15,6 @@
 
 - [[ Install Release ]]
 - [[ Settings And Commands ]]
+- [[ Custom Problems ]]
 <!-- - [[ Useful Snippets | Snippets ]] -->
 <!-- - [[ File I/O | File IO]] -->
-- [[ Custom Problems ]]
