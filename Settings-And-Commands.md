@@ -1,8 +1,10 @@
 ### Settings
 
 -   **acmx.run.timeLimit** Maximum time limit in seconds to run the program on each test case.
--   **acmx.execution.showRunIconInEditorTitleMenu** Whether to show `Run File` icon in editor title menu.
--   **acmx.execution.showCompileIconInEditorTitleMenu** Whether to show `Compile File` icon in editor title menu.
+-   **acmx.execution.showRunIconInEditorTitleMenu** Whether to show `Run` icon in editor title menu.
+-   **acmx.execution.showCompileIconInEditorTitleMenu** Whether to show `Compile` icon in editor title menu.
+-   **acmx.execution.showSubmitIconInEditorTitleMenu** Whether to show `Submit` icon in editor title menu.
+-   **acmx.execution.showStressIconInEditorTitleMenu** Whether to show `Stress` icon in editor title menu.
 -   **acmx.stress.times** Number of times to run the solution in stress mode.
 -   **acmx.configuration.copyToClipboardCommand** Command to run to copy to clipboard. Leave empty to copy main program. `$CODE` is expanded to the path of the code.
 -   **acmx.configuration.tasks** Path to default tasks file to include in the workspace.
@@ -26,6 +28,6 @@
 -   **ACMX: Stress** Run the solution against correct program using testcases from generator. Useful to find failing and corner cases.
 -   **ACMX: Upgrade** Generate relevant files to call stress.
 -   **ACMX: Compile** Compile main solution.
--   **ACMX: Copy Submission** Execute __copyToClipboardCommand__ and puts it on the clipboard.
+-   **ACMX: Copy Submission** Execute **copyToClipboardCommand** and puts it on the clipboard.
 
 <!-- Add link from each setting to relevant pieces in the wiki -->
