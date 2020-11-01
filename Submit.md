@@ -1,12 +1,12 @@
-To submit directly from the extension use the command `ACMX: Submit` or activate submit button in [[ configuration | Settings And Commands ]] **showSubmitIconInEditorTitleMenu**. Submissions are submitted using [cf-tools](https://github.com/xalanq/cf-tool). Make sure to [install it](https://github.com/xalanq/cf-tool#installation) and [configure it](https://github.com/xalanq/cf-tool#usage) before trying to submit. ACMX assumes there is a global command `cf` which available in the shell which runs `cf-tool` binary.
+To submit directly from the extension use the command `ACMX: Submit` or activate submit button in [[ configuration | Settings And Commands ]] **showSubmitIconInEditorTitleMenu**. Submissions are done using 3rd party tools that can be executed from the terminal.
 
-After sending to submit a shell is opened and the following command is executed:
+Specify the command **acmx.configuration.submitCommand** to be executed in order to submit the solution. The following tags will be expanded with relevant information:
 
-```
-cf submit -f $CODE $URL
-```
+-   \$CODE: Path to the solution
+-   \$URL: Url of the problem to submit
 
--   \$CODE is automatically replaced by the path to the main solution
--   \$URL is automatically replaced by the url of the problem.
+If the settings **acmx.configuration.copyToClipboardCommand** exists (i.e. it is not empty), it will be executed first, and its output will be used as submission.
 
-TODO: Add gif using submit
+The default for **acmx.configuration.submitCommand** is `cf submit -f $CODE $URL` which invokes [cf-tools](https://github.com/xalanq/cf-tool) from the terminal to perform the submission. Notice before being able to submit using this tools it is required to [install it](https://github.com/xalanq/cf-tool#installation) and [configure it](https://github.com/xalanq/cf-tool#usage).
+
+There are other 3rd party tools that can be used such as [Online Judge Tools(oj)](https://github.com/online-judge-tools/oj). Make sure to check your preferred tool to make automatic submissions.
